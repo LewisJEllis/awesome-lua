@@ -230,6 +230,7 @@ For more on the differences (particularly between `lanes` and `luaproc`), see th
 ### Digital Signal Processing
 - [LuaFFT](https://github.com/h4rm/luafft) - An easy to use Fast Fourier Transformation package in pure Lua.
 - [Worp](http://worp.zevv.nl/about.html) - Sound/music/DSP engine written for LuaJIT.
+- [kanti-tts](https://github.com/kantiai/kanti-tts-lua) - Offline English text to speech for Lua 5.1 to 5.5 and LuaJIT, with the engine and the voice compiled in.
 
 
 ### Hardware and Embedded Systems
